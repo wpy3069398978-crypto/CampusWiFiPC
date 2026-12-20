@@ -1,1 +1,1 @@
-{"version":"1.2.0","downloadUrl":"https://github.com/wpy3069398978-crypto/CampusWiFiPC/releases/download/v1.2.0/CampusWiFiPC-Setup-1.2.0.exe","notes":"修复缓存清理不及时；单实例防多开；修复托盘里再点图标窗口黑屏。"}
+{"version":"1.3.0","downloadUrl":"https://github.com/wpy3069398978-crypto/CampusWiFiPC/releases/download/v1.3.0/CampusWiFiPC-Setup-1.3.0.exe","notes":"修复校园网下载更新失败，自动换镜像站；点更新后显示下载进度窗口。"}
